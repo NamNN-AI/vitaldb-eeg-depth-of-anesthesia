@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+
+# Downloaded raw VitalDB CSVs, generated feature tables, and trained model binaries
+data/
+results/
+
+# Local presentation/defense notes
+*.docx
+
+# Python, Jupyter & OS artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
