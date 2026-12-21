@@ -1,6 +1,6 @@
 # Depth-of-Anesthesia (BIS) Estimation from Two-Channel VitalDB EEG
 
-![CI](https://github.com/duy12345-6789/vitaldb-eeg-depth-of-anesthesia/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/NamNN-AI/vitaldb-eeg-depth-of-anesthesia/actions/workflows/ci.yml/badge.svg)
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-CUDA%2012.4-EE4C2C?logo=pytorch&logoColor=white)
 ![VitalDB](https://img.shields.io/badge/Dataset-VitalDB%20EEG-06b6d4)
